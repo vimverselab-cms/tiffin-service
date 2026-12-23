@@ -1,0 +1,267 @@
+{
+  "title": "Weekly Tiffin Menu — Lunch & Dinner Rotation with Portions | Thalibari Tiffin",
+  "description": "Seven days of lunch and dinner: Bangla and English dish names, ingredients, spice level, rice grams and curry pieces, allergens, and a printable weekly menu.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1743674453123-93356ade2891?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Weekly Tiffin Menu — Lunch & Dinner Rotation with Portions | Thalibari Tiffin",
+    "description": "Seven days of lunch and dinner: Bangla and English dish names, ingredients, spice level, rice grams and curry pieces, allergens, and a printable weekly menu.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Weekly Tiffin Menu — Lunch & Dinner Rotation with Portions | Thalibari Tiffin",
+    "description": "Seven days of lunch and dinner: Bangla and English dish names, ingredients, spice level, rice grams and curry pieces, allergens, and a printable weekly menu."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Menu",
+    "name": "Thalibari Tiffin weekly menu",
+    "inLanguage": [
+      "en",
+      "bn"
+    ],
+    "provider": {
+      "@type": "FoodEstablishment",
+      "name": "Thalibari Tiffin"
+    },
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Saturday",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Rui fish jhol with potato",
+            "alternateName": "রুই মাছের ঝোল",
+            "description": "Rui fish, Potato, Onion, Turmeric, Cumin, Green chilli, Mustard oil, Coriander leaves"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Bottle-gourd leaf bhaji",
+            "alternateName": "লাউ শাক ভাজি",
+            "description": "Lau shak, Garlic, Dry red chilli, Soybean oil, Salt",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Egg bhuna",
+            "alternateName": "ডিম ভুনা",
+            "description": "Egg, Onion, Tomato, Ginger-garlic paste, Turmeric, Chilli powder, Garam masala, Soybean oil"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Red lentil dal",
+            "alternateName": "মসুর ডাল",
+            "description": "Masoor dal, Turmeric, Onion, Garlic, Cumin, Dry red chilli, Soybean oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Sunday",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Chicken jhol with potato",
+            "alternateName": "মুরগির ঝোল",
+            "description": "Chicken (broiler), Potato, Onion, Ginger, Garlic, Cumin, Turmeric, Soybean oil"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Sweet pumpkin bhaji",
+            "alternateName": "মিষ্টি কুমড়া ভাজি",
+            "description": "Sweet pumpkin, Onion, Kalonji, Green chilli, Soybean oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Mixed vegetable niramish with roti",
+            "alternateName": "সবজি নিরামিষ",
+            "description": "Cauliflower, Potato, Carrot, Beans, Green peas, Ginger, Panch phoron, Soybean oil, Atta (roti)",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chana dal with coconut",
+            "alternateName": "ছোলার ডাল",
+            "description": "Chana dal, Grated coconut, Cumin, Bay leaf, Turmeric, Ghee",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Monday",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Tilapia bhuna",
+            "alternateName": "তেলাপিয়া ভুনা",
+            "description": "Tilapia fish, Onion, Tomato, Turmeric, Chilli powder, Coriander, Mustard oil"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Spinach with garlic",
+            "alternateName": "পালং শাক ভাজি",
+            "description": "Spinach, Garlic, Onion, Green chilli, Soybean oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Beef curry with potato",
+            "alternateName": "গরুর মাংস আলু দিয়ে",
+            "description": "Beef, Potato, Onion, Ginger-garlic paste, Red chilli, Garam masala, Bay leaf, Soybean oil"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cucumber and tomato salad",
+            "alternateName": "শসা-টমেটো সালাদ",
+            "description": "Cucumber, Tomato, Onion, Green chilli, Lemon, Salt",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Tuesday",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Fried fish with dal",
+            "alternateName": "মাছ ভাজা ও ডাল",
+            "description": "Katla fish, Turmeric, Chilli powder, Salt, Mustard oil, Masoor dal"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Potato and pointed-gourd bhaji",
+            "alternateName": "আলু-পটল ভাজি",
+            "description": "Potato, Potol (pointed gourd), Onion, Turmeric, Soybean oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chicken bhuna",
+            "alternateName": "মুরগি ভুনা",
+            "description": "Chicken (broiler), Onion, Tomato, Yoghurt, Ginger-garlic paste, Garam masala, Soybean oil"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Roasted moong dal",
+            "alternateName": "মুগ ডাল",
+            "description": "Moong dal, Ginger, Turmeric, Cumin, Ghee",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Wednesday",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Small prawns with bottle gourd",
+            "alternateName": "চিংড়ি লাউ",
+            "description": "Prawns, Bottle gourd, Onion, Turmeric, Cumin, Green chilli, Soybean oil"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Okra bhaji",
+            "alternateName": "ঢেঁড়স ভাজি",
+            "description": "Okra, Onion, Turmeric, Green chilli, Soybean oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Mutton curry (mid-week special)",
+            "alternateName": "খাসির মাংস",
+            "description": "Mutton, Onion, Yoghurt, Ginger-garlic paste, Red chilli, Cardamom, Cinnamon, Soybean oil"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cabbage and peas bhaji",
+            "alternateName": "বাঁধাকপি ভাজি",
+            "description": "Cabbage, Green peas, Potato, Cumin, Turmeric, Soybean oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Thursday",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Polao with chicken roast",
+            "alternateName": "পোলাও ও মুরগির রোস্ট",
+            "description": "Chinigura rice, Chicken, Yoghurt, Ghee, Onion, Cardamom, Cinnamon, Sugar"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cucumber raita",
+            "alternateName": "শসার রায়তা",
+            "description": "Yoghurt, Cucumber, Roasted cumin, Salt",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chickpea ghugni with roti",
+            "alternateName": "ঘুগনি ও রুটি",
+            "description": "Dried chickpeas, Potato, Onion, Tamarind, Roasted cumin, Green chilli, Atta (roti)",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Red amaranth bhaji",
+            "alternateName": "লাল শাক ভাজি",
+            "description": "Lal shak, Garlic, Dry red chilli, Soybean oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Friday",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Bhuna khichuri with egg",
+            "alternateName": "ভুনা খিচুড়ি ও ডিম",
+            "description": "Rice, Moong dal, Egg, Ghee, Onion, Ginger, Bay leaf, Green chilli"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Potato and aubergine bhorta",
+            "alternateName": "আলু ও বেগুন ভর্তা",
+            "description": "Potato, Aubergine, Onion, Green chilli, Coriander leaves, Mustard oil",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Beef tehari",
+            "alternateName": "বিফ তেহারি",
+            "description": "Chinigura rice, Beef, Potato, Yoghurt, Mustard oil, Green chilli, Garam masala"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Rice payesh",
+            "alternateName": "চালের পায়েস",
+            "description": "Milk, Kalijira rice, Sugar, Cardamom, Raisins, Cashew",
+            "suitableForDiet": "https://schema.org/VegetarianDiet"
+          }
+        ]
+      }
+    ]
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FBF4E7\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

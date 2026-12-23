@@ -1,0 +1,39 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Weekly menu",
+          "href": "/menu",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Build my plan",
+          "href": "/plan",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policies",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Thalibari Tiffin"
+}

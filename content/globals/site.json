@@ -1,0 +1,16 @@
+{
+  "name": "Thalibari Tiffin",
+  "tagline": "Ghorer ranna, roj",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Thalibari Tiffin",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "hello@thalibari.example",
+  "phone": "01712-000002",
+  "address": "House 14, Road 3, Mohammadia Housing, Mohammadpur, Dhaka 1207",
+  "social": []
+}

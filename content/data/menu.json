@@ -1,0 +1,47 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Weekly menu",
+  "text2": "The weekly rotation",
+  "text3": "Seven days,",
+  "text4": "fourteen boxes",
+  "text5": "এই সপ্তাহের রান্না",
+  "text6": "The same rotation runs every week, Saturday to Friday. Filter by day, meal or veg, open a dish for its ingredients and portion, and print the week for your fridge door.",
+  "image1": {
+    "src": "https://images.unsplash.com/photo-1565556250026-9ba22083e3e0?w=900&q=80&auto=format&fit=crop",
+    "alt": "Cooked rice and several home-style dishes in bowls on a table",
+    "title": null,
+    "width": 900,
+    "height": 700,
+    "loading": "lazy"
+  },
+  "text7": "Search",
+  "text8": "Day",
+  "text9": "Meal",
+  "text10": "Type",
+  "text11": "Portion preview",
+  "text12": "Reset filters",
+  "text13": "Print this week",
+  "text14": "No dish matches those filters",
+  "text15": "Try another day or meal, or clear the search. Every day has at least one vegetarian dish.",
+  "text16": "Show the whole week",
+  "text17": "Vegetarian",
+  "text18": "Fish, meat or egg",
+  "text19": "Spice level out of 3",
+  "text20": "Main",
+  "text21": "Swappable in your plan",
+  "text22": "Allergens are listed per dish from our recipes. The kitchen handles fish, prawns, milk, egg, wheat, mustard and nuts every day, so we cannot promise any box is free of them.",
+  "image2": {
+    "src": "/assets/img/fallback.svg",
+    "alt": "",
+    "title": null,
+    "width": 800,
+    "height": 560,
+    "loading": "lazy"
+  }
+}

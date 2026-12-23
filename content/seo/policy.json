@@ -1,0 +1,27 @@
+{
+  "title": "Privacy, Terms, Refund & Pause and Delivery Policy — Thalibari Tiffin",
+  "description": "How Thalibari Tiffin handles your details, what a plan request means, pauses and refunds, cut-off times, delivery slots and allergen information.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1743674453123-93356ade2891?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, Terms, Refund & Pause and Delivery Policy — Thalibari Tiffin",
+    "description": "How Thalibari Tiffin handles your details, what a plan request means, pauses and refunds, cut-off times, delivery slots and allergen information.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Privacy, Terms, Refund & Pause and Delivery Policy — Thalibari Tiffin",
+    "description": "How Thalibari Tiffin handles your details, what a plan request means, pauses and refunds, cut-off times, delivery slots and allergen information."
+  },
+  "schema": null,
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FBF4E7\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

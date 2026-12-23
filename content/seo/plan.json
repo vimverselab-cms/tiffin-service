@@ -1,0 +1,80 @@
+{
+  "title": "Build Your Tiffin Plan — Meals, Days, Add-ons & Delivery Slot | Thalibari Tiffin",
+  "description": "Choose a trial, weekly or monthly plan, lunch, dinner or both, your days, dish swaps, add-ons, zone and slot. See the live price and send the plan on WhatsApp. No online payment.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1743674453123-93356ade2891?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Build Your Tiffin Plan — Meals, Days, Add-ons & Delivery Slot | Thalibari Tiffin",
+    "description": "Choose a trial, weekly or monthly plan, lunch, dinner or both, your days, dish swaps, add-ons, zone and slot. See the live price and send the plan on WhatsApp. No online payment.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Build Your Tiffin Plan — Meals, Days, Add-ons & Delivery Slot | Thalibari Tiffin",
+    "description": "Choose a trial, weekly or monthly plan, lunch, dinner or both, your days, dish swaps, add-ons, zone and slot. See the live price and send the plan on WhatsApp. No online payment."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Tiffin meal plan delivery",
+    "provider": {
+      "@type": "FoodEstablishment",
+      "name": "Thalibari Tiffin"
+    },
+    "areaServed": "Dhaka",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Weekly lunch",
+        "price": 150,
+        "priceCurrency": "BDT",
+        "unitText": "per meal box"
+      },
+      {
+        "@type": "Offer",
+        "name": "Weekly dinner",
+        "price": 140,
+        "priceCurrency": "BDT",
+        "unitText": "per meal box"
+      },
+      {
+        "@type": "Offer",
+        "name": "Weekly lunch + dinner",
+        "price": 140,
+        "priceCurrency": "BDT",
+        "unitText": "per meal box"
+      },
+      {
+        "@type": "Offer",
+        "name": "Monthly lunch",
+        "price": 135,
+        "priceCurrency": "BDT",
+        "unitText": "per meal box"
+      },
+      {
+        "@type": "Offer",
+        "name": "Monthly dinner",
+        "price": 125,
+        "priceCurrency": "BDT",
+        "unitText": "per meal box"
+      },
+      {
+        "@type": "Offer",
+        "name": "Monthly lunch + dinner",
+        "price": 125,
+        "priceCurrency": "BDT",
+        "unitText": "per meal box"
+      }
+    ]
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FBF4E7\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

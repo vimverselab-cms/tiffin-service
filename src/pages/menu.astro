@@ -1,0 +1,122 @@
+---
+// Migrated from menu.html. Texts, links and images live in content/data/menu.json.
+import data from '../../content/data/menu.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/menu.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"menu"},"styles":["https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='tf.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#1A120D':'#FBF4E7');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main" tabindex="-1">
+  <section class="page-head">
+    <div class="wrap page-head-grid">
+      <div class="min-w-0">
+        <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+        <p {...cms.field('text2', 'text', { class: "eyebrow mt-6" })}>{cms.text('text2')}</p>
+        <h1 class="h-display page-title mt-3"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+        <p lang="bn" {...cms.field('text5', 'text', { class: "hero-bn bn" })}>{cms.text('text5')}</p>
+        <p {...cms.field('text6', 'text', { class: "lede mt-4" })}>{cms.text('text6')}</p>
+      </div>
+      <figure class="page-head-photo"><img fetchpriority="high" onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image1', 'image')} /></figure>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap">
+      <form class="menu-filters" id="menu-filters" role="search" aria-label="Filter the weekly menu" novalidate>
+        <div class="field field-search">
+          <label for="mf-q" {...cms.field('text7', 'text', { class: "filter-label" })}>{cms.text('text7')}</label>
+          <div class="search-input">
+            <i data-lucide="search" class="ico h-4 w-4" aria-hidden="true"></i>
+            <input id="mf-q" class="input" type="search" placeholder="Dish, Bangla name or ingredient" autocomplete="off" enterkeyhint="search" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="mf-day" {...cms.field('text8', 'text', { class: "filter-label" })}>{cms.text('text8')}</label>
+          <div class="select-wrap">
+            <select id="mf-day" class="input"></select>
+            <i data-lucide="chevron-down" class="chev h-4 w-4" aria-hidden="true"></i>
+          </div>
+        </div>
+        <div class="field">
+          <span id="mf-meal-label" {...cms.field('text9', 'text', { class: "filter-label" })}>{cms.text('text9')}</span>
+          <div class="seg seg-sm" role="radiogroup" aria-labelledby="mf-meal-label" id="mf-meal"></div>
+        </div>
+        <div class="field">
+          <span id="mf-veg-label" {...cms.field('text10', 'text', { class: "filter-label" })}>{cms.text('text10')}</span>
+          <div class="seg seg-sm" role="radiogroup" aria-labelledby="mf-veg-label" id="mf-veg"></div>
+        </div>
+        <div class="field">
+          <span id="mf-por-label" {...cms.field('text11', 'text', { class: "filter-label" })}>{cms.text('text11')}</span>
+          <div class="seg seg-sm" role="radiogroup" aria-labelledby="mf-por-label" id="mf-portion"></div>
+        </div>
+      </form>
+
+      <div class="menu-toolbar">
+        <p class="result-count" id="menu-count" role="status" aria-live="polite">All dishes</p>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" class="btn btn-ghost btn-sm" id="menu-reset" hidden><i data-lucide="rotate-ccw" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></button>
+          <button type="button" class="btn btn-ghost btn-sm" id="menu-print"><i data-lucide="printer" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span></button>
+        </div>
+      </div>
+
+      <div class="print-head" aria-hidden="true">
+        <p class="print-brand" id="print-brand">Thalibari Tiffin</p>
+        <p id="print-contact">WhatsApp</p>
+      </div>
+
+      <div class="week" id="week-grid"></div>
+
+      <div class="empty" id="menu-empty" hidden>
+        <span class="empty-ico"><i data-lucide="soup" class="h-6 w-6" aria-hidden="true"></i></span>
+        <h2 {...cms.field('text14', 'text', { class: "h-card" })}>{cms.text('text14')}</h2>
+        <p {...cms.field('text15', 'text', { class: "text-muted" })}>{cms.text('text15')}</p>
+        <button type="button" id="menu-empty-reset" {...cms.field('text16', 'text', { class: "btn btn-primary mt-4" })}>{cms.text('text16')}</button>
+      </div>
+
+      <div class="legend" aria-label="Legend">
+        <span class="veg-mark is-veg"><span class="veg-sq" aria-hidden="true"></span><span {...cms.field('text17', 'text')}>{cms.text('text17')}</span></span>
+        <span class="veg-mark is-nonveg"><span class="veg-sq" aria-hidden="true"></span><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span></span>
+        <span class="legend-spice"><span class="spice" aria-hidden="true"><i class="spice-dot is-on"></i><i class="spice-dot is-on"></i><i class="spice-dot"></i></span><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span></span>
+        <span class="legend-main"><span {...cms.field('text20', 'text', { class: "main-tag" })}>{cms.text('text20')}</span><span {...cms.field('text21', 'text')}>{cms.text('text21')}</span></span>
+      </div>
+      <p {...cms.field('text22', 'text', { class: "hint mt-4" })}>{cms.text('text22')}</p>
+    </div>
+  </section>
+
+  
+  <div class="drawer" id="dish-panel" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dp-title">
+    <div class="drawer-inner">
+      <div class="drawer-media">
+        <img id="dp-img" onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image2', 'image')} />
+        <button type="button" class="icon-btn drawer-close" data-close="dish-panel" data-autofocus aria-label="Close dish details"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+        <span class="cooked-tag" id="dp-day">Saturday lunch</span>
+      </div>
+      <div class="drawer-body" id="dp-body">
+        <p class="dish-bn bn" id="dp-bn"></p>
+        <h2 class="h-card dish-title" id="dp-title">Dish</h2>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/planner.js"></script>
+<script is:inline src="/assets/js/app.js"></script>
+
+</BaseLayout>
